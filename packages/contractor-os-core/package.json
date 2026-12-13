@@ -107,7 +107,7 @@
   "devDependencies": {
     "typescript": "5.8.3",
     "convex": "1.46.0",
-    "convex-helpers": "0.1.124",
+    "convex-helpers": "0.1.132",
     "convex-test": "0.0.59",
     "vitest": "4.1.11",
     "@edge-runtime/vm": "5.0.0",
