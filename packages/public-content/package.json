@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@painter-os-bts/backend": "*",
-    "convex": "^1.45.0",
+    "convex": "^1.48.0",
     "@painter-os-bts/domain": "*"
   }
 }

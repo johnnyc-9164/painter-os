@@ -13,7 +13,7 @@
     "@convex-dev/better-auth": "^0.12.5",
     "@convex-dev/rate-limiter": "0.4.1",
     "better-auth": "1.6.22",
-    "convex": "^1.45.0",
+    "convex": "^1.48.0",
     "zod": "^4.5.4",
     "image-size": "2.0.2"
   },
