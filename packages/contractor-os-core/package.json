@@ -111,7 +111,7 @@
     "convex-test": "0.0.59",
     "vitest": "4.1.11",
     "@edge-runtime/vm": "5.0.0",
-    "vite": "8.2.0"
+    "vite": "8.4.4"
   },
   "engines": {
     "node": ">=22"
